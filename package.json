@@ -1,0 +1,14 @@
+{
+  "name": "polyester-testnet-book-observer",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Independent read-only order-book snapshot observer for Polyester Testnet",
+  "engines": {"node": ">=22"},
+  "bin": {"polyester-book": "./rest-book.mjs"},
+  "files": ["rest-book.mjs", "polyester-public-book/snapshot.mjs", "fixtures", "LICENSE", "NOTICE.md"],
+  "scripts": {
+    "example": "node rest-book.mjs fixtures/book-two-sided.json BTC-USDT 2",
+    "test": "node polyester-public-book/test.mjs && node --test test-cli.mjs"
+  }
+}

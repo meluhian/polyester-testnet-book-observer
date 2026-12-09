@@ -1,0 +1,6 @@
+{
+  "tsSec": "1767225601",
+  "maxOpenOrdersTotal": 100,
+  "assets": [{"asset": "BTC", "includedInEquity": false, "quantityScale": 8}],
+  "pairs": [{"symbolId": 101, "symbol": "BTC-USDT", "baseAsset": "BTC", "quoteAsset": "USDT", "status": "PAIR_STATUS_ENABLED", "tickSize": "0.1", "stepSize": "0.0001", "minQtyBase": "0.0001", "minNotionalQuote": "5.0"}]
+}
